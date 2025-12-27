@@ -1,0 +1,32 @@
+body{
+    background-image: url('https://img.freepik.com/free-vector/office-interior-open-space-flat-design-vector-illustration-businessmen-talking-modern-meeting-room-conference-hall_126523-3102.jpg?semt=ais_hybrid&w=740&q=80');
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: rgb(4, 4, 139);
+}
+div h1{
+    /* margin-left: 250px; */
+    font-size: 40px;
+}
+div h1:hover{
+    transform:scale(1.1);
+    color: rgb(22, 75, 236);
+}
+nav ul{
+    text-align: center;
+}
+nav ul button{
+    display: inline;
+    color: white;
+    text-decoration: none;
+}
+.first{
+/* margin-left: 40px; */
+/* border-color: white; */
+}
+.second{
+    margin-left: 20px;
+}
+.third{
+    margin-left: 20px;
+}
